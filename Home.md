@@ -7,9 +7,9 @@ Welcome to the ITLec.Xrm.JS wiki!
 * [How To Create Web Resource Displays All Entities Logical NameLookup Using Web API Inside MS Dynamics 365 CRM?](http://www.itlec.com/2017/09/All-Entities-LogicalName-Lookup-WebResource-Dynamics365.html)
 
 # Available Functions:-
-* ITLecXrmUtils:-
- * * GetXrm()
- * GetJSON()
- * GetWindowParent()
+* ### ITLecXrmUtils:-
+* * GetXrm()
+* * GetJSON()
+* * GetWindowParent()
 
 
