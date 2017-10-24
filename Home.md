@@ -8,7 +8,7 @@ Welcome to the ITLec.Xrm.JS wiki!
 
 # Available Functions:-
 * ITLecXrmUtils:-
- * GetXrm()
+ * * GetXrm()
  * GetJSON()
  * GetWindowParent()
 
