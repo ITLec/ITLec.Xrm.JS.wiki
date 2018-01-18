@@ -13,5 +13,44 @@ Welcome to the ITLec.Xrm.JS wiki!
 * * GetXrm()
 * * GetJSON()
 * * GetWindowParent()
+* * GetMscrm()
+* * SetLookupObjectsWithCallback(callbackReference,
+                lookupField,
+                lookupStyle,   // "single" or "multi"
+                lookupTypes,
+                lookupBrowse,
+                bindingColumns,
+                additionalParams,
+                showNew,        // "0" or "1"
+                showProp,
+                bPopulateLookup,
+                defaultType
+                searchString,
+                dataProviderOverride,
+                defaultViewId,
+                customViews,
+                filterRelationshipId,
+                rId,
+                rType,
+                rDependAttr,
+                allowFilterOff,
+                disableQuickFind,
+                disableViewPicker,
+                viewsIds,
+                additionalFetchFilter,
+                additionalFetchFilterTypes
+                )
+* ### ITLecXrmUtilsLookup:-
+* * ITLecXrmUtilsLookup.OpenLookupFilter('Account Advanced Find View', AlertItems);
+        function AlertItems(lookupItems)
+        {
+            if (lookupItems != null) {
+                if (lookupItems.items.length > 0) {
+                    var lookupItemName = lookupItems.items[0].name;
+                    var lookupItemId = lookupItems.items[0].id;
+                    alert(lookupItemId);
+                }
+            }
+        }
 
 
