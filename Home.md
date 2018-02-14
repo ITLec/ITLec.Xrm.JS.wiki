@@ -53,4 +53,8 @@ Welcome to the ITLec.Xrm.JS wiki!
             }
         }
 
+* ### ITLecXrmUtilsControl :-
+* * GetControlValue()
+* * SetControlValue()
+* * GetAttributeControlType() //Retun standard, iframe, lookup, optionset, subgrid, webresource, notes, timercontrol, kbsearch, customcontrol: <namespace>.<name>, customcontrol: <namespace>.<name>, customsubgrid:<namespace>.<name>//Return will be string "boolean,datetime,decimal,double,integer,lookup,memo,money,optionset,string"
 
