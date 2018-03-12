@@ -58,3 +58,8 @@ Welcome to the ITLec.Xrm.JS wiki!
 * * SetControlValue()
 * * GetAttributeControlType() //Retun standard, iframe, lookup, optionset, subgrid, webresource, notes, timercontrol, kbsearch, customcontrol: <namespace>.<name>, customcontrol: <namespace>.<name>, customsubgrid:<namespace>.<name>//Return will be string "boolean,datetime,decimal,double,integer,lookup,memo,money,optionset,string"
 
+
+* ### ITLecHTTPUtilsRequest :-
+* * GetODataObjectResult(url)
+* * PostAsync(_Url, functionName)
+* * GetAsync(_Url, functionName)
